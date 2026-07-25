@@ -1,0 +1,16 @@
+streamlit
+python-dotenv
+pypdf
+pandas
+openpyxl
+sentence-transformers
+chromadb
+langchain
+langchain-community
+langchain-openai
+langchain-ollama
+crewai
+requests
+openai
+numpy
+streamlit-mic-recorder
